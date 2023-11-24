@@ -1,5 +1,4 @@
-`
-#https://github.com/inastitch/inastitch/wiki/Howto-build
+```#https://github.com/inastitch/inastitch/wiki/Howto-build
 #https://github.com/inastitch/inastitch
 from ubuntu:focal
 ARG DEBIAN_FRONTEND=noninteractive
@@ -51,4 +50,4 @@ RUN make -j4
 #RUN CMAKE_SYSTEM_NAME= 
 
 
-`
+```
